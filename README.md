@@ -18,4 +18,4 @@ A: yes, please feel free to edit in any way of your choosing
 
 Middleman uses an [Attribution 4.0 International License](LICENSE)
 
-# [SEE THE MOST RECENT RELEASE](https://github.com/legoabel2011/MIDDLEMAN/releases/tag/main).
+# [SEE THE MOST RECENT RELEASE](https://github.com/legoabel2011/MIDDLEMAN/releases/tag/1.1).
